@@ -11,7 +11,7 @@ BeautyCam 스타일의 안드로이드 뷰티 카메라 앱.
 ![원본 | 기본 보정 | 강한 보정](docs/before_after.jpg)
 
 ## 설치
-[Releases](../../releases/latest)에서 `GlowCam.apk`를 폰으로 받아서 실행 → "출처를 알 수 없는 앱 설치" 허용.
+[**GlowCam.apk 다운로드**](https://github.com/dltnwls237-rgb/glowcam/raw/main/release/GlowCam.apk)를 폰으로 받아서 실행 → "출처를 알 수 없는 앱 설치" 허용.
 
 ## 구조
 | 파일 | 역할 |
